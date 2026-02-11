@@ -1,0 +1,42 @@
+group: flores_xx_en
+task:
+  - flores_mkd_Cyrl-eng_Latn
+  - flores_hrv_Latn-eng_Latn
+  - flores_rus_Cyrl-eng_Latn
+  - flores_slk_Latn-eng_Latn
+  - flores_srp_Cyrl-eng_Latn
+  - flores_ukr_Cyrl-eng_Latn
+  - flores_afr_Latn-eng_Latn
+  - flores_ltz_Latn-eng_Latn
+  - flores_dan_Latn-eng_Latn
+  - flores_nld_Latn-eng_Latn
+  - flores_deu_Latn-eng_Latn
+  - flores_ben_Beng-eng_Latn
+  - flores_hin_Deva-eng_Latn
+  - flores_kan_Knda-eng_Latn
+  - flores_mal_Mlym-eng_Latn
+  - flores_mar_Deva-eng_Latn
+  - flores_npi_Deva-eng_Latn
+  - flores_tam_Taml-eng_Latn
+  - flores_tel_Telu-eng_Latn
+  - flores_smo_Latn-eng_Latn
+  - flores_jav_Latn-eng_Latn
+  - flores_ceb_Latn-eng_Latn
+  - flores_tgl_Latn-eng_Latn
+  - flores_ind_Latn-eng_Latn
+  - flores_zsm_Latn-eng_Latn
+  - flores_spa_Latn-eng_Latn
+  - flores_por_Latn-eng_Latn
+  - flores_fra_Latn-eng_Latn
+  - flores_gle_Latn-eng_Latn
+  - flores_ita_Latn-eng_Latn
+  - flores_ron_Latn-eng_Latn
+aggregate_metric_list:
+  - metric: bleu
+    aggregation: mean
+    weight_by_size: true
+  - metric: chrf
+    aggregation: mean
+    weight_by_size: true
+metadata:
+  version: 1.0

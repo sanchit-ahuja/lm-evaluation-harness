@@ -1,0 +1,14 @@
+group: flores
+group_alias: flores_bidirectional
+task:
+  - flores_en_xx
+  - flores_xx_en
+aggregate_metric_list:
+  - metric: bleu
+    aggregation: mean
+    weight_by_size: true
+  - metric: chrf
+    aggregation: mean
+    weight_by_size: true
+metadata:
+  version: 1.0
