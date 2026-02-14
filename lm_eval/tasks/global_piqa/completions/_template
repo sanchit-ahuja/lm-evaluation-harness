@@ -1,5 +1,9 @@
 dataset_path: mrlbenchmarks/global-piqa-nonparallel
 output_type: multiple_choice
+num_fewshot: 2
+
+fewshot_config:
+  sampler: first_n
 test_split: test
 doc_to_text: prompt
 doc_to_target: label
