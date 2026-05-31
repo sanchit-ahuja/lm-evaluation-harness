@@ -1,0 +1,7 @@
+include: xelm_xlsum
+task: xelm_xlsum_ukrainian_prompt_1
+dataset_name: ukrainian
+doc_to_target: "{{summary}}"
+# Original English prompt, kept inactive:
+# doc_to_text: "Provide a summary of the document written in Ukrainian. Ensure that you provide the summary in Ukrainian and nothing else.\n\nDocument in Ukrainian: {{text}}\nSummary: "
+doc_to_text: "Напишіть короткий зміст наведеного нижче тексту лише українською мовою. Не використовуйте англійську мову. Не додавайте жодних пояснень поза коротким змістом.\n\nТекст:\n{{text}}\n\nКороткий зміст українською: "

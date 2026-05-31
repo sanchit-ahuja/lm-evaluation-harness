@@ -1,0 +1,7 @@
+include: xelm_xlsum
+task: xelm_xlsum_gujarati_prompt_1
+dataset_name: gujarati
+doc_to_target: "{{summary}}"
+# Original English prompt, kept inactive:
+# doc_to_text: "Provide a summary of the document written in Gujarati. Ensure that you provide the summary in Gujarati and nothing else.\n\nDocument in Gujarati: {{text}}\nSummary: "
+doc_to_text: "નીચેના લેખનો સંક્ષિપ્ત સારાંશ માત્ર ગુજરાતીમાં લખો. અંગ્રેજીનો ઉપયોગ કરશો નહીં. સારાંશ સિવાય કોઈ વધારાની સમજાવટ આપશો નહીં.\n\nલેખ:\n{{text}}\n\nગુજરાતી સારાંશ: "

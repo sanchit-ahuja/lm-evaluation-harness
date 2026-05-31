@@ -1,0 +1,7 @@
+include: xelm_xlsum
+task: xelm_xlsum_punjabi_prompt_1
+dataset_name: punjabi
+doc_to_target: "{{summary}}"
+# Original English prompt, kept inactive:
+# doc_to_text: "Provide a summary of the document written in Punjabi. Ensure that you provide the summary in Punjabi and nothing else.\n\nDocument in Punjabi: {{text}}\nSummary: "
+doc_to_text: "ਹੇਠਾਂ ਦਿੱਤੇ ਲੇਖ ਦਾ ਸੰਖੇਪ ਸਾਰ ਸਿਰਫ਼ ਪੰਜਾਬੀ ਵਿੱਚ ਲਿਖੋ। ਅੰਗਰੇਜ਼ੀ ਦੀ ਵਰਤੋਂ ਨਾ ਕਰੋ। ਸਾਰ ਤੋਂ ਇਲਾਵਾ ਕੋਈ ਵਾਧੂ ਵਿਆਖਿਆ ਨਾ ਦਿਓ।\n\nਲੇਖ:\n{{text}}\n\nਪੰਜਾਬੀ ਸਾਰ: "

@@ -1,0 +1,7 @@
+include: xelm_xlsum
+task: xelm_xlsum_portuguese_prompt_1
+dataset_name: portuguese
+doc_to_target: "{{summary}}"
+# Original English prompt, kept inactive:
+# doc_to_text: "Provide a summary of the document written in Portuguese. Ensure that you provide the summary in Portuguese and nothing else.\n\nDocument in Portuguese: {{text}}\nSummary: "
+doc_to_text: "Escreva um resumo breve do artigo abaixo apenas em português. Não use inglês. Não adicione nenhuma explicação fora do resumo.\n\nArtigo:\n{{text}}\n\nResumo em português: "

@@ -1,7 +1,7 @@
 """
 FLORES Translation Task Generator
 
-Generates YAML task configs for English<->X translation pairs across 32 languages
+Generates YAML task configs for English<->X translation pairs across 53 languages
 from 5 language families using the FLORES-200 dataset.
 
 Usage:
@@ -16,20 +16,31 @@ from pathlib import Path
 # Language mapping: FLORES-200 code -> English display name
 # Organized by language family
 LANGS = {
-    # Slavic
+    # Slavic held-in
     "mkd_Cyrl": "Macedonian",
     "hrv_Latn": "Croatian",
     "rus_Cyrl": "Russian",
     "slk_Latn": "Slovak",
     "srp_Cyrl": "Serbian",
     "ukr_Cyrl": "Ukrainian",
-    # Germanic
+    # Slavic held-out
+    "bul_Cyrl": "Bulgarian",
+    "ces_Latn": "Czech",
+    "pol_Latn": "Polish",
+    "slv_Latn": "Slovenian",
+    "lit_Latn": "Lithuanian",
+    "lvs_Latn": "Latvian",
+    # Germanic held-in
     "afr_Latn": "Afrikaans",
     "ltz_Latn": "Luxembourgish",
     "dan_Latn": "Danish",
     "nld_Latn": "Dutch",
+    # Germanic held-out
     "deu_Latn": "German",
-    # Indic
+    "swe_Latn": "Swedish",
+    "nob_Latn": "Norwegian Bokmål",
+    "isl_Latn": "Icelandic",
+    # Indic held-in
     "ben_Beng": "Bengali",
     "hin_Deva": "Hindi",
     "kan_Knda": "Kannada",
@@ -38,20 +49,36 @@ LANGS = {
     "npi_Deva": "Nepali",
     "tam_Taml": "Tamil",
     "tel_Telu": "Telugu",
-    # Austronesian
+    # Indic held-out
+    "asm_Beng": "Assamese",
+    "guj_Gujr": "Gujarati",
+    "ory_Orya": "Odia",
+    "pan_Guru": "Punjabi",
+    "sin_Sinh": "Sinhala",
+    "urd_Arab": "Urdu",
+    "snd_Arab": "Sindhi",
+    # Austronesian held-in
     "smo_Latn": "Samoan",
     "jav_Latn": "Javanese",
     "ceb_Latn": "Cebuano",
     "tgl_Latn": "Tagalog",
     "ind_Latn": "Indonesian",
     "zsm_Latn": "Malay",
-    # Romance
+    # Austronesian held-out
+    "ilo_Latn": "Ilocano",
+    "war_Latn": "Waray",
+    "plt_Latn": "Malagasy",
+    "mri_Latn": "Māori",
+    "sun_Latn": "Sundanese",
+    # Romance held-in
     "spa_Latn": "Spanish",
     "por_Latn": "Portuguese",
     "fra_Latn": "French",
-    "gle_Latn": "Irish",
+    "glg_Latn": "Galician",
     "ita_Latn": "Italian",
     "ron_Latn": "Romanian",
+    # Romance held-out
+    "cat_Latn": "Catalan",
 }
 
 
@@ -83,7 +110,11 @@ def gen_lang_yamls(output_dir: str, overwrite: bool = False):
             "include": "../flores_common.yaml",
             "task": en_xx_task_name,
             "dataset_name": f"eng_Latn-{lang_code}",
-            "doc_to_text": f"English: {{{{sentence_eng_Latn}}}}\n{lang_name}: ",
+            "doc_to_text": (
+                "You are a translation expert. Translate the following English "
+                f"sentences to {lang_name}\n"
+                f"English: {{{{sentence_eng_Latn}}}}\n{lang_name}: "
+            ),
             "doc_to_target": f"sentence_{lang_code}",
         }
         
@@ -104,7 +135,11 @@ def gen_lang_yamls(output_dir: str, overwrite: bool = False):
             "include": "../flores_common.yaml",
             "task": xx_en_task_name,
             "dataset_name": f"{lang_code}-eng_Latn",
-            "doc_to_text": f"{lang_name}: {{{{sentence_{lang_code}}}}}\nEnglish: ",
+            "doc_to_text": (
+                "You are a translation expert. Translate the following "
+                f"{lang_name} sentences to English\n"
+                f"{lang_name}: {{{{sentence_{lang_code}}}}}\nEnglish: "
+            ),
             "doc_to_target": "sentence_eng_Latn",
         }
         

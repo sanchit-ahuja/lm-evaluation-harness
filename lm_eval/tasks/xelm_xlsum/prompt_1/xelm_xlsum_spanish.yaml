@@ -1,0 +1,7 @@
+include: xelm_xlsum
+task: xelm_xlsum_spanish_prompt_1
+dataset_name: spanish
+doc_to_target: "{{summary}}"
+# Original English prompt, kept inactive:
+# doc_to_text: "Provide a summary of the document written in Spanish. Ensure that you provide the summary in Spanish and nothing else.\n\nDocument in Spanish: {{text}}\nSummary: "
+doc_to_text: "Escribe un resumen breve del siguiente artículo solo en español. No uses inglés. No añadas ninguna explicación fuera del resumen.\n\nArtículo:\n{{text}}\n\nResumen en español: "

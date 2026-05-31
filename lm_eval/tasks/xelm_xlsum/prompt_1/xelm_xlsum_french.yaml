@@ -1,0 +1,7 @@
+include: xelm_xlsum
+task: xelm_xlsum_french_prompt_1
+dataset_name: french
+doc_to_target: "{{summary}}"
+# Original English prompt, kept inactive:
+# doc_to_text: "Provide a summary of the document written in French. Ensure that you provide the summary in French and nothing else.\n\nDocument in French: {{text}}\nSummary: "
+doc_to_text: "Rédigez un bref résumé de l'article ci-dessous uniquement en français. N'utilisez pas l'anglais. N'ajoutez aucune explication en dehors du résumé.\n\nArticle:\n{{text}}\n\nRésumé en français: "

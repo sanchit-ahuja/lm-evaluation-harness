@@ -1,0 +1,7 @@
+include: xelm_xlsum
+task: xelm_xlsum_tamil_prompt_1
+dataset_name: tamil
+doc_to_target: "{{summary}}"
+# Original English prompt, kept inactive:
+# doc_to_text: "Provide a summary of the document written in Tamil. Ensure that you provide the summary in Tamil and nothing else.\n\nDocument in Tamil: {{text}}\nSummary: "
+doc_to_text: "கீழே உள்ள கட்டுரையின் சுருக்கத்தை தமிழில் மட்டுமே எழுதுங்கள். ஆங்கிலத்தைப் பயன்படுத்த வேண்டாம். சுருக்கத்திற்கு வெளியே எந்த விளக்கத்தையும் சேர்க்க வேண்டாம்.\n\nகட்டுரை:\n{{text}}\n\nதமிழ் சுருக்கம்: "

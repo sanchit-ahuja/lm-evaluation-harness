@@ -1,0 +1,7 @@
+include: xelm_xlsum
+task: xelm_xlsum_nepali_prompt_1
+dataset_name: nepali
+doc_to_target: "{{summary}}"
+# Original English prompt, kept inactive:
+# doc_to_text: "Provide a summary of the document written in Nepali. Ensure that you provide the summary in Nepali and nothing else.\n\nDocument in Nepali: {{text}}\nSummary: "
+doc_to_text: "तलको लेखको छोटो सारांश केवल नेपालीमा लेख्नुहोस्। अंग्रेजी प्रयोग नगर्नुहोस्। सारांशबाहेक कुनै अतिरिक्त व्याख्या नदिनुहोस्।\n\nलेख:\n{{text}}\n\nनेपाली सारांश: "

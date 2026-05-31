@@ -1,0 +1,7 @@
+include: xelm_xlsum
+task: xelm_xlsum_hindi_prompt_1
+dataset_name: hindi
+doc_to_target: "{{summary}}"
+# Original English prompt, kept inactive:
+# doc_to_text: "Provide a summary of the document written in Hindi. Ensure that you provide the summary in Hindi and nothing else.\n\nDocument in Hindi: {{text}}\nSummary: "
+doc_to_text: "नीचे दिए गए लेख का संक्षिप्त सारांश केवल हिंदी में लिखें। अंग्रेज़ी का उपयोग न करें। सारांश के अलावा कोई अतिरिक्त व्याख्या न दें।\n\nलेख:\n{{text}}\n\nहिंदी सारांश: "

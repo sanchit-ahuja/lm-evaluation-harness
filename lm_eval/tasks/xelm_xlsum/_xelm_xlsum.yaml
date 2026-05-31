@@ -1,0 +1,33 @@
+group: xelm_xlsum
+task:
+  # Slavic held-in XLSUM coverage: ru, sr, uk
+  - xelm_xlsum_russian_prompt_1
+  - xelm_xlsum_serbian_cyrillic_prompt_1
+  - xelm_xlsum_serbian_latin_prompt_1
+  - xelm_xlsum_ukrainian_prompt_1
+  # Germanic held-in XLSUM coverage: en
+  - xelm_xlsum_english_prompt_1
+  # Indic held-in XLSUM coverage: bn, hi, mr, ne, ta, te
+  - xelm_xlsum_bengali_prompt_1
+  - xelm_xlsum_hindi_prompt_1
+  - xelm_xlsum_marathi_prompt_1
+  - xelm_xlsum_nepali_prompt_1
+  - xelm_xlsum_tamil_prompt_1
+  - xelm_xlsum_telugu_prompt_1
+  # Austronesian held-in XLSUM coverage: id
+  - xelm_xlsum_indonesian_prompt_1
+  # Romance held-in XLSUM coverage: es, pt, fr
+  - xelm_xlsum_spanish_prompt_1
+  - xelm_xlsum_portuguese_prompt_1
+  - xelm_xlsum_french_prompt_1
+  # Indic held-out XLSUM coverage: gu, pa, si, ur
+  - xelm_xlsum_gujarati_prompt_1
+  - xelm_xlsum_punjabi_prompt_1
+  - xelm_xlsum_sinhala_prompt_1
+  - xelm_xlsum_urdu_prompt_1
+aggregate_metric_list:
+  - metric: rougeL
+    aggregation: mean
+    weight_by_size: true
+metadata:
+  version: 1

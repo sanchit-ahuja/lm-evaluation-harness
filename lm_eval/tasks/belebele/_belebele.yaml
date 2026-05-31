@@ -1,6 +1,35 @@
 group: belebele
 task:
-  # Balto-Slavic
+  # Balto-Slavic (held-out)
+  - belebele_bul_Cyrl
+  - belebele_ces_Latn
+  - belebele_pol_Latn
+  - belebele_slv_Latn
+  - belebele_lit_Latn
+  - belebele_lvs_Latn
+  # Germanic (held-out)
+  - belebele_deu_Latn
+  - belebele_swe_Latn
+  - belebele_nob_Latn
+  - belebele_isl_Latn
+  # Indo-Aryan (held-out)
+  - belebele_asm_Beng
+  - belebele_guj_Gujr
+  - belebele_ory_Orya
+  - belebele_pan_Guru
+  - belebele_sin_Sinh
+  - belebele_urd_Arab
+  - belebele_snd_Arab
+  # Austronesian (held-out)
+  - belebele_ilo_Latn
+  - belebele_war_Latn
+  - belebele_plt_Latn
+  - belebele_mri_Latn
+  - belebele_sun_Latn
+  # Romance (held-out)
+  - belebele_cat_Latn
+  # Held-in languages:
+    # Balto-Slavic
   - belebele_mkd_Cyrl
   - belebele_hrv_Latn
   - belebele_rus_Cyrl
@@ -45,43 +74,38 @@ metadata:
   version: 0.1
 
 
-
-# group: belebele
-# task:
-#   # Balto-Slavic (held-out)
-#   - belebele_bul_Cyrl
-#   - belebele_ces_Latn
-#   - belebele_pol_Latn
-#   - belebele_slv_Latn
-#   - belebele_lit_Latn
-#   - belebele_lvs_Latn
-#   # Germanic (held-out)
-#   - belebele_deu_Latn
-#   - belebele_swe_Latn
-#   - belebele_nob_Latn
-#   - belebele_isl_Latn
-#   # Indo-Aryan (held-out)
-#   - belebele_asm_Beng
-#   - belebele_guj_Gujr
-#   - belebele_ory_Orya
-#   - belebele_pan_Guru
-#   - belebele_sin_Sinh
-#   - belebele_urd_Arab
-#   - belebele_snd_Arab
-#   # Austronesian (held-out)
-#   - belebele_ilo_Latn
-#   - belebele_war_Latn
-#   - belebele_plt_Latn
-#   - belebele_mri_Latn
-#   - belebele_sun_Latn
-#   # Romance (held-out)
-#   - belebele_cat_Latn
-# aggregate_metric_list:
-#   - aggregation: mean
-#     metric: acc
-#     weight_by_size: true
-#   - aggregation: mean
-#     metric: acc_norm
-#     weight_by_size: true
-# metadata:
-#   version: 0.1
+# Held-in languages:
+#   # Balto-Slavic
+#   - belebele_mkd_Cyrl
+#   - belebele_hrv_Latn
+#   - belebele_rus_Cyrl
+#   - belebele_slk_Latn
+#   - belebele_srp_Cyrl
+#   - belebele_ukr_Cyrl
+#   # Germanic
+#   - belebele_afr_Latn
+#   - belebele_dan_Latn
+#   - belebele_nld_Latn
+#   - belebele_eng_Latn
+#   # Indo-Aryan
+#   - belebele_ben_Beng
+#   - belebele_hin_Deva
+#   - belebele_mar_Deva
+#   - belebele_npi_Deva
+#   # Dravidian
+#   - belebele_kan_Knda
+#   - belebele_mal_Mlym
+#   - belebele_tam_Taml
+#   - belebele_tel_Telu
+#   # Austronesian
+#   - belebele_jav_Latn
+#   - belebele_ceb_Latn
+#   - belebele_tgl_Latn
+#   - belebele_ind_Latn
+#   - belebele_zsm_Latn
+#   # Romance
+#   - belebele_spa_Latn
+#   - belebele_por_Latn
+#   - belebele_fra_Latn
+#   - belebele_ita_Latn
+#   - belebele_ron_Latn

@@ -1,0 +1,7 @@
+include: xelm_xlsum
+task: xelm_xlsum_russian_prompt_1
+dataset_name: russian
+doc_to_target: "{{summary}}"
+# Original English prompt, kept inactive:
+# doc_to_text: "Provide a summary of the document written in Russian. Ensure that you provide the summary in Russian and nothing else.\n\nDocument in Russian: {{text}}\nSummary: "
+doc_to_text: "Напишите краткое содержание следующего текста только на русском языке. Не используйте английский язык. Не добавляйте никаких объяснений вне краткого содержания.\n\nТекст:\n{{text}}\n\nКраткое содержание на русском: "

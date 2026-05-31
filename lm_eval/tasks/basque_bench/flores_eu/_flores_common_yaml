@@ -1,4 +1,4 @@
-tag: flores
+tag: flores_basque
 dataset_path: facebook/flores
 dataset_name: all
 output_type: generate_until

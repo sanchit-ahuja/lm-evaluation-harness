@@ -122,6 +122,23 @@ class WhitespaceFilter(Filter):
         return filtered_resps
 
 
+@register_filter("flores_first_line")
+class FloresFirstLineFilter(Filter):
+    """Keep the first non-empty translation line from a FLORES generation."""
+
+    def apply(self, resps: list[list[str]], docs: list[dict]) -> list[list[str]]:
+        def truncate(resp: str) -> str:
+            if not resp:
+                return resp
+            resp = resp.lstrip()
+            cuts = [i for i in (resp.find("\\n"), resp.find("\n")) if i >= 0]
+            if cuts:
+                resp = resp[: min(cuts)]
+            return resp.strip()
+
+        return [[truncate(resp) for resp in response_set] for response_set in resps]
+
+
 @register_filter("multi_choice_regex")
 class MultiChoiceRegexFilter(RegexFilter):
     """

@@ -1,5 +1,43 @@
 group: global_piqa_completions
 task:
+  # Slavic (held-out)
+  - task: global_piqa_completions_bul_cyrl
+    task_alias: bul_cyrl
+  - task: global_piqa_completions_ces_latn
+    task_alias: ces_latn
+  - task: global_piqa_completions_pol_latn
+    task_alias: pol_latn
+  - task: global_piqa_completions_slv_latn
+    task_alias: slv_latn
+  - task: global_piqa_completions_lit_latn
+    task_alias: lit_latn
+  # Germanic (held-out)
+  - task: global_piqa_completions_deu_latn
+    task_alias: deu_latn
+  - task: global_piqa_completions_swe_latn
+    task_alias: swe_latn
+  - task: global_piqa_completions_nob_latn
+    task_alias: nob_latn
+  - task: global_piqa_completions_isl_latn
+    task_alias: isl_latn
+  # Indo-Aryan (held-out)
+  - task: global_piqa_completions_asm_beng
+    task_alias: asm_beng
+  - task: global_piqa_completions_guj_gujr
+    task_alias: guj_gujr
+  - task: global_piqa_completions_pan_guru
+    task_alias: pan_guru
+  - task: global_piqa_completions_sin_sinh
+    task_alias: sin_sinh
+  - task: global_piqa_completions_urd_arab
+    task_alias: urd_arab
+  - task: global_piqa_completions_snd_arab
+    task_alias: snd_arab
+  # Romance (held-out)
+  - task: global_piqa_completions_cat_latn
+    task_alias: cat_latn
+  
+ # Held-in languages:
   # Balto-Slavic
   - task: global_piqa_completions_mkd_cyrl
     task_alias: mkd_cyrl
@@ -64,6 +102,8 @@ task:
     task_alias: ita_latn
   - task: global_piqa_completions_ron_latn
     task_alias: ron_latn
+  - task: global_piqa_completions_glg_latn
+    task_alias: glg_latn
 aggregate_metric_list:
   - metric: acc
     aggregation: mean
@@ -76,3 +116,72 @@ aggregate_metric_list:
     weight_by_size: true
 metadata:
   version: 1.0
+
+
+# Held-in languages:
+#   # Balto-Slavic
+#   - task: global_piqa_completions_mkd_cyrl
+#     task_alias: mkd_cyrl
+#   - task: global_piqa_completions_hrv_latn
+#     task_alias: hrv_latn
+#   - task: global_piqa_completions_rus_cyrl
+#     task_alias: rus_cyrl
+#   - task: global_piqa_completions_slk_latn
+#     task_alias: slk_latn
+#   - task: global_piqa_completions_srp_cyrl
+#     task_alias: srp_cyrl
+#   - task: global_piqa_completions_ukr_cyrl
+#     task_alias: ukr_cyrl
+#   # Germanic
+#   - task: global_piqa_completions_nld_latn
+#     task_alias: nld_latn
+#   - task: global_piqa_completions_eng_latn
+#     task_alias: eng_latn
+#   # Indo-Aryan
+#   - task: global_piqa_completions_ben_beng
+#     task_alias: ben_beng
+#   - task: global_piqa_completions_hin_deva
+#     task_alias: hin_deva
+#   - task: global_piqa_completions_mar_deva
+#     task_alias: mar_deva
+#   - task: global_piqa_completions_npi_deva
+#     task_alias: npi_deva
+#   # Dravidian
+#   - task: global_piqa_completions_kan_knda
+#     task_alias: kan_knda
+#   - task: global_piqa_completions_mal_mlym
+#     task_alias: mal_mlym
+#   - task: global_piqa_completions_tam_taml
+#     task_alias: tam_taml
+#   - task: global_piqa_completions_tel_telu
+#     task_alias: tel_telu
+#   # Austronesian
+#   - task: global_piqa_completions_jav_latn
+#     task_alias: jav_latn
+#   - task: global_piqa_completions_tgl_latn
+#     task_alias: tgl_latn
+#   - task: global_piqa_completions_ind_latn
+#     task_alias: ind_latn
+#   - task: global_piqa_completions_zsm_latn
+#     task_alias: zsm_latn
+#   # Romance
+#   - task: global_piqa_completions_spa_latn_mexi
+#     task_alias: spa_latn_mexi
+#   - task: global_piqa_completions_spa_latn_peru
+#     task_alias: spa_latn_peru
+#   - task: global_piqa_completions_spa_latn_spai
+#     task_alias: spa_latn_spai
+#   - task: global_piqa_completions_por_latn_braz
+#     task_alias: por_latn_braz
+#   - task: global_piqa_completions_por_latn_port
+#     task_alias: por_latn_port
+#   - task: global_piqa_completions_fra_latn_cana
+#     task_alias: fra_latn_cana
+#   - task: global_piqa_completions_fra_latn_fran
+#     task_alias: fra_latn_fran
+#   - task: global_piqa_completions_ita_latn
+#     task_alias: ita_latn
+#   - task: global_piqa_completions_ron_latn
+#     task_alias: ron_latn
+#   - task: global_piqa_completions_glg_latn
+#     task_alias: glg_latn

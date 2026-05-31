@@ -1,0 +1,7 @@
+include: xelm_xlsum
+task: xelm_xlsum_serbian_latin_prompt_1
+dataset_name: serbian_latin
+doc_to_target: "{{summary}}"
+# Original English prompt, kept inactive:
+# doc_to_text: "Provide a summary of the document written in Serbian Latin. Ensure that you provide the summary in Serbian Latin and nothing else.\n\nDocument in Serbian Latin: {{text}}\nSummary: "
+doc_to_text: "Napišite kratak sažetak sledećeg teksta samo na srpskoj latinici. Ne koristite engleski jezik. Ne dodajte nikakva objašnjenja van sažetka.\n\nTekst:\n{{text}}\n\nSažetak na srpskoj latinici: "

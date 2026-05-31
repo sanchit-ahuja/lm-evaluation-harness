@@ -1,0 +1,7 @@
+include: xelm_xlsum
+task: xelm_xlsum_indonesian_prompt_1
+dataset_name: indonesian
+doc_to_target: "{{summary}}"
+# Original English prompt, kept inactive:
+# doc_to_text: "Provide a summary of the document written in Indonesian. Ensure that you provide the summary in Indonesian and nothing else.\n\nDocument in Indonesian: {{text}}\nSummary: "
+doc_to_text: "Tulis ringkasan singkat dari artikel berikut hanya dalam bahasa Indonesia. Jangan gunakan bahasa Inggris. Jangan tambahkan penjelasan apa pun di luar ringkasan.\n\nArtikel:\n{{text}}\n\nRingkasan bahasa Indonesia: "

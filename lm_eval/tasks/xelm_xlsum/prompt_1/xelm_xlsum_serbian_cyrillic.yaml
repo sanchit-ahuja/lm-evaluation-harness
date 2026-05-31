@@ -1,0 +1,7 @@
+include: xelm_xlsum
+task: xelm_xlsum_serbian_cyrillic_prompt_1
+dataset_name: serbian_cyrillic
+doc_to_target: "{{summary}}"
+# Original English prompt, kept inactive:
+# doc_to_text: "Provide a summary of the document written in Serbian Cyrillic. Ensure that you provide the summary in Serbian Cyrillic and nothing else.\n\nDocument in Serbian Cyrillic: {{text}}\nSummary: "
+doc_to_text: "Напишите кратак сажетак следећег текста само на српској ћирилици. Не користите енглески језик. Не додајте никаква објашњења ван сажетка.\n\nТекст:\n{{text}}\n\nСажетак на српској ћирилици: "

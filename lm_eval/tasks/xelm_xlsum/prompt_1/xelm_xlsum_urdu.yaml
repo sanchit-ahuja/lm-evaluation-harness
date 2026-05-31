@@ -1,0 +1,7 @@
+include: xelm_xlsum
+task: xelm_xlsum_urdu_prompt_1
+dataset_name: urdu
+doc_to_target: "{{summary}}"
+# Original English prompt, kept inactive:
+# doc_to_text: "Provide a summary of the document written in Urdu. Ensure that you provide the summary in Urdu and nothing else.\n\nDocument in Urdu: {{text}}\nSummary: "
+doc_to_text: "درج ذیل مضمون کا مختصر خلاصہ صرف اردو میں لکھیں۔ انگریزی استعمال نہ کریں۔ خلاصے کے علاوہ کوئی اضافی وضاحت شامل نہ کریں۔\n\nمضمون:\n{{text}}\n\nاردو خلاصہ: "

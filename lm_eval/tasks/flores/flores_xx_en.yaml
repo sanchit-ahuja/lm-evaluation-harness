@@ -1,5 +1,30 @@
 group: flores_xx_en
 task:
+  # Held-out languages:
+  - flores_bul_Cyrl-eng_Latn
+  - flores_ces_Latn-eng_Latn
+  - flores_pol_Latn-eng_Latn
+  - flores_slv_Latn-eng_Latn
+  - flores_lit_Latn-eng_Latn
+  - flores_lvs_Latn-eng_Latn
+  - flores_deu_Latn-eng_Latn
+  - flores_swe_Latn-eng_Latn
+  - flores_nob_Latn-eng_Latn
+  - flores_isl_Latn-eng_Latn
+  - flores_asm_Beng-eng_Latn
+  - flores_guj_Gujr-eng_Latn
+  - flores_ory_Orya-eng_Latn
+  - flores_pan_Guru-eng_Latn
+  - flores_sin_Sinh-eng_Latn
+  - flores_urd_Arab-eng_Latn
+  - flores_snd_Arab-eng_Latn
+  - flores_ilo_Latn-eng_Latn
+  - flores_war_Latn-eng_Latn
+  - flores_plt_Latn-eng_Latn
+  - flores_mri_Latn-eng_Latn
+  - flores_sun_Latn-eng_Latn
+  - flores_cat_Latn-eng_Latn
+  # Held-in languages:
   - flores_mkd_Cyrl-eng_Latn
   - flores_hrv_Latn-eng_Latn
   - flores_rus_Cyrl-eng_Latn
@@ -10,7 +35,6 @@ task:
   - flores_ltz_Latn-eng_Latn
   - flores_dan_Latn-eng_Latn
   - flores_nld_Latn-eng_Latn
-  - flores_deu_Latn-eng_Latn
   - flores_ben_Beng-eng_Latn
   - flores_hin_Deva-eng_Latn
   - flores_kan_Knda-eng_Latn
@@ -28,7 +52,7 @@ task:
   - flores_spa_Latn-eng_Latn
   - flores_por_Latn-eng_Latn
   - flores_fra_Latn-eng_Latn
-  - flores_gle_Latn-eng_Latn
+  - flores_glg_Latn-eng_Latn
   - flores_ita_Latn-eng_Latn
   - flores_ron_Latn-eng_Latn
 aggregate_metric_list:
@@ -40,3 +64,36 @@ aggregate_metric_list:
     weight_by_size: true
 metadata:
   version: 1.0
+
+
+# Held-in languages:
+#   - flores_mkd_Cyrl-eng_Latn
+#   - flores_hrv_Latn-eng_Latn
+#   - flores_rus_Cyrl-eng_Latn
+#   - flores_slk_Latn-eng_Latn
+#   - flores_srp_Cyrl-eng_Latn
+#   - flores_ukr_Cyrl-eng_Latn
+#   - flores_afr_Latn-eng_Latn
+#   - flores_ltz_Latn-eng_Latn
+#   - flores_dan_Latn-eng_Latn
+#   - flores_nld_Latn-eng_Latn
+#   - flores_ben_Beng-eng_Latn
+#   - flores_hin_Deva-eng_Latn
+#   - flores_kan_Knda-eng_Latn
+#   - flores_mal_Mlym-eng_Latn
+#   - flores_mar_Deva-eng_Latn
+#   - flores_npi_Deva-eng_Latn
+#   - flores_tam_Taml-eng_Latn
+#   - flores_tel_Telu-eng_Latn
+#   - flores_smo_Latn-eng_Latn
+#   - flores_jav_Latn-eng_Latn
+#   - flores_ceb_Latn-eng_Latn
+#   - flores_tgl_Latn-eng_Latn
+#   - flores_ind_Latn-eng_Latn
+#   - flores_zsm_Latn-eng_Latn
+#   - flores_spa_Latn-eng_Latn
+#   - flores_por_Latn-eng_Latn
+#   - flores_fra_Latn-eng_Latn
+#   - flores_glg_Latn-eng_Latn
+#   - flores_ita_Latn-eng_Latn
+#   - flores_ron_Latn-eng_Latn

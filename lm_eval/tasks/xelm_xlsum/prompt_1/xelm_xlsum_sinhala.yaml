@@ -1,0 +1,7 @@
+include: xelm_xlsum
+task: xelm_xlsum_sinhala_prompt_1
+dataset_name: sinhala
+doc_to_target: "{{summary}}"
+# Original English prompt, kept inactive:
+# doc_to_text: "Provide a summary of the document written in Sinhala. Ensure that you provide the summary in Sinhala and nothing else.\n\nDocument in Sinhala: {{text}}\nSummary: "
+doc_to_text: "පහත ලිපියේ කෙටි සාරාංශය සිංහලෙන් පමණක් ලියන්න. ඉංග්‍රීසි භාවිතා නොකරන්න. සාරාංශයෙන් පිටත අමතර පැහැදිලි කිරීමක් එක් නොකරන්න.\n\nලිපිය:\n{{text}}\n\nසිංහල සාරාංශය: "
